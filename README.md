@@ -1,0 +1,1 @@
+# xiaomi_amethyst_goodix_firmware_new
